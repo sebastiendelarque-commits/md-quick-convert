@@ -1,0 +1,32 @@
+TITLE: Formation montage – prémontage
+FCM: NON-DROP FRAME
+
+001  TESTFORM AA/V  C        00:00:00:00 00:00:06:06 01:00:00:00 01:00:06:06
+* FROM CLIP NAME: test_formation.mp4
+* LOC: 01:00:00:00 YELLOW Intro + annonce
+* COMMENT: Garde « …on va voir » ; coupe avant « comment, euh, » (bégaiement 6,16-7,52)
+
+002  TESTFORM AA/V  C        00:00:07:06 00:00:09:14 01:00:06:06 01:00:08:14
+* FROM CLIP NAME: test_formation.mp4
+* LOC: 01:00:06:06 YELLOW Annonce (suite)
+* COMMENT: Reprend sur « comment préparer un dérush efficace » ; raccord sur l'attaque de « comment » (7,34)
+
+003  TESTFORM AA/V  C        00:00:19:05 00:00:22:09 01:00:08:14 01:00:11:18
+* FROM CLIP NAME: test_formation.mp4
+* LOC: 01:00:08:14 YELLOW Étape 1 (bonne prise)
+* COMMENT: La 1re prise 10,16-13,64 (« regarder l'image ») + 3,9 s de blanc + « je reprends » sont écartés : reprise_probable
+
+004  TESTFORM AA/V  C        00:00:22:24 00:00:27:00 01:00:11:18 01:00:15:19
+* FROM CLIP NAME: test_formation.mp4
+* LOC: 01:00:11:18 YELLOW Repérage
+* COMMENT: Phrase complète ; coupe à la fin de « reprises » avant le son non transcrit
+
+005  TESTFORM AA/V  C        00:00:32:19 00:00:42:20 01:00:15:19 01:00:25:20
+* FROM CLIP NAME: test_formation.mp4
+* LOC: 01:00:15:19 YELLOW Partie 2 – choix des plans
+* COMMENT: Écarte 28,1-29,9 (son non transcrit, « 2. » p=0,05 : tic verbal) + 2,9 s de blanc. In calé sur la 1re image du plan 2 (vérifié à 25 i/s)
+
+006  TESTFORM AA/V  C        00:00:43:22 00:00:54:10 01:00:25:20 01:00:36:08
+* FROM CLIP NAME: test_formation.mp4
+* LOC: 01:00:25:20 YELLOW Partie 3 + conclusion
+* COMMENT: In sur la 1re image du plan 3 (vérifié à 10 i/s) ; supprime 1,2 s de blanc ; finit 0,4 s après « bientôt »
