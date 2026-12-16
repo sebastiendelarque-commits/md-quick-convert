@@ -1,0 +1,38 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE fcpxml>
+<fcpxml version="1.9">
+  <resources>
+    <format id="r1" frameDuration="1/25s" width="1280" height="720"/>
+    <asset id="r2" name="test_formation" start="0s" duration="282/5s" hasVideo="1" hasAudio="1" format="r1">
+      <media-rep kind="original-media" src="file://test_formation.mp4"/>
+    </asset>
+  </resources>
+  <library>
+    <event name="Formation montage – prémontage">
+      <project name="Formation montage – prémontage">
+        <sequence format="r1" duration="908/25s" tcStart="0s" tcFormat="NDF">
+          <spine>
+        <asset-clip ref="r2" name="Intro + annonce" offset="0s" start="0s" duration="156/25s" tcFormat="NDF">
+          <note>Garde « …on va voir » ; coupe avant « comment, euh, » (bégaiement 6,16-7,52)</note>
+        </asset-clip>
+        <asset-clip ref="r2" name="Annonce (suite)" offset="156/25s" start="181/25s" duration="58/25s" tcFormat="NDF">
+          <note>Reprend sur « comment préparer un dérush efficace » ; raccord sur l'attaque de « comment » (7,34)</note>
+        </asset-clip>
+        <asset-clip ref="r2" name="Étape 1 (bonne prise)" offset="214/25s" start="96/5s" duration="79/25s" tcFormat="NDF">
+          <note>La 1re prise 10,16-13,64 (« regarder l'image ») + 3,9 s de blanc + « je reprends » sont écartés : reprise_probable</note>
+        </asset-clip>
+        <asset-clip ref="r2" name="Repérage" offset="293/25s" start="574/25s" duration="101/25s" tcFormat="NDF">
+          <note>Phrase complète ; coupe à la fin de « reprises » avant le son non transcrit</note>
+        </asset-clip>
+        <asset-clip ref="r2" name="Partie 2 – choix des plans" offset="394/25s" start="819/25s" duration="251/25s" tcFormat="NDF">
+          <note>Écarte 28,1-29,9 (son non transcrit, « 2. » p=0,05 : tic verbal) + 2,9 s de blanc. In calé sur la 1re image du plan 2 (vérifié à 25 i/s)</note>
+        </asset-clip>
+        <asset-clip ref="r2" name="Partie 3 + conclusion" offset="129/5s" start="1097/25s" duration="263/25s" tcFormat="NDF">
+          <note>In sur la 1re image du plan 3 (vérifié à 10 i/s) ; supprime 1,2 s de blanc ; finit 0,4 s après « bientôt »</note>
+        </asset-clip>
+          </spine>
+        </sequence>
+      </project>
+    </event>
+  </library>
+</fcpxml>

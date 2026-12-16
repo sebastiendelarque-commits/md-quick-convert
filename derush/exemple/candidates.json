@@ -1,0 +1,104 @@
+{
+  "note": "Indices automatiques à vérifier avec `extract`. Ce ne sont pas des décisions de coupe.",
+  "compte": {
+    "begaiement": 2,
+    "hesitation": 2,
+    "mot_incertain": 5,
+    "reprise_probable": 1,
+    "silence_long": 3,
+    "son_non_transcrit": 1,
+    "fin_sans_parole": 1
+  },
+  "candidats": [
+    {
+      "type": "begaiement",
+      "debut": 6.16,
+      "fin": 7.52,
+      "detail": "comment, euh, comment"
+    },
+    {
+      "type": "hesitation",
+      "debut": 6.92,
+      "fin": 7.02,
+      "detail": "euh,"
+    },
+    {
+      "type": "mot_incertain",
+      "debut": 8.3,
+      "fin": 8.64,
+      "detail": "dérache (p=0.36)"
+    },
+    {
+      "type": "reprise_probable",
+      "debut": 10.16,
+      "fin": 22.04,
+      "detail": "« la première étape c » répété (segments 3 et 5)"
+    },
+    {
+      "type": "begaiement",
+      "debut": 11.68,
+      "fin": 12.6,
+      "detail": "de, euh, de"
+    },
+    {
+      "type": "hesitation",
+      "debut": 12.16,
+      "fin": 12.22,
+      "detail": "euh,"
+    },
+    {
+      "type": "mot_incertain",
+      "debut": 12.6,
+      "fin": 12.9,
+      "detail": "regarder (p=0.343)"
+    },
+    {
+      "type": "silence_long",
+      "debut": 13.695,
+      "fin": 17.63,
+      "detail": "3.9s de silence"
+    },
+    {
+      "type": "son_non_transcrit",
+      "debut": 28.088,
+      "fin": 29.857,
+      "detail": "1.8s de son, 0.0s couverts par des mots fiables : musique, bruit, parole inaudible ou mal reconnue ?"
+    },
+    {
+      "type": "mot_incertain",
+      "debut": 28.5,
+      "fin": 29.02,
+      "detail": "2. (p=0.048)"
+    },
+    {
+      "type": "silence_long",
+      "debut": 29.857,
+      "fin": 32.763,
+      "detail": "2.9s de silence"
+    },
+    {
+      "type": "mot_incertain",
+      "debut": 35.44,
+      "fin": 35.56,
+      "detail": "bon (p=0.068)"
+    },
+    {
+      "type": "mot_incertain",
+      "debut": 47.96,
+      "fin": 48.08,
+      "detail": "puis (p=0.168)"
+    },
+    {
+      "type": "fin_sans_parole",
+      "debut": 53.88,
+      "fin": 56.42,
+      "detail": "après le dernier mot"
+    },
+    {
+      "type": "silence_long",
+      "debut": 54.015,
+      "fin": 56.427,
+      "detail": "2.4s de silence"
+    }
+  ]
+}

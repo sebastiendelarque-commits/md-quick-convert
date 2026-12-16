@@ -1,0 +1,44 @@
+{
+  "video": "test_formation.mp4",
+  "titre": "Formation montage – prémontage",
+  "coupes": [
+    {
+      "in": 0.0,
+      "out": 6.2,
+      "label": "Intro + annonce",
+      "raison": "Garde « …on va voir » ; coupe avant « comment, euh, » (bégaiement 6,16-7,52)"
+    },
+    {
+      "in": 7.3,
+      "out": 9.5,
+      "label": "Annonce (suite)",
+      "raison": "Reprend sur « comment préparer un dérush efficace » ; raccord sur l'attaque de « comment » (7,34)"
+    },
+    {
+      "in": 19.25,
+      "out": 22.3,
+      "label": "Étape 1 (bonne prise)",
+      "raison": "La 1re prise 10,16-13,64 (« regarder l'image ») + 3,9 s de blanc + « je reprends » sont écartés : reprise_probable"
+    },
+    {
+      "in": 23.0,
+      "out": 26.95,
+      "label": "Repérage",
+      "raison": "Phrase complète ; coupe à la fin de « reprises » avant le son non transcrit"
+    },
+    {
+      "in": 32.76,
+      "out": 42.8,
+      "label": "Partie 2 – choix des plans",
+      "raison": "Écarte 28,1-29,9 (son non transcrit, « 2. » p=0,05 : tic verbal) + 2,9 s de blanc. In calé sur la 1re image du plan 2 (vérifié à 25 i/s)",
+      "pad": false
+    },
+    {
+      "in": 43.88,
+      "out": 54.4,
+      "label": "Partie 3 + conclusion",
+      "raison": "In sur la 1re image du plan 3 (vérifié à 10 i/s) ; supprime 1,2 s de blanc ; finit 0,4 s après « bientôt »",
+      "pad": false
+    }
+  ]
+}
